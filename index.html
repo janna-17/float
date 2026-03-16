@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<style>
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.5;
+    margin: 0;
+    padding: 40px 20px;
+    background-color: #eef2f3;
+    color: #333;
+  }
+
+  .resume-container {
+    max-width: 850px;
+    margin: auto;
+    background: #fff;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* Header Section */
+  .header {
+    display: flex;
+    align-items: center;
+    background: #2c3e50;
+    color: white;
+    padding: 30px;
+  }
+
+  .profile-pic {
+    width: 120px;
+    height: 120px;
+    background-color: #ecf0f1;
+    border-radius: 50%;
+    margin-right: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 3px solid #3498db;
+    overflow: hidden;
+    flex-shrink: 0;
+  }
+
+  .header-text h1 { 
+    margin: 0; 
+    font-size: 2em; 
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+  
+  .contact-info { 
+    font-size: 0.85em; 
+    margin: 5px 0;
+    color: #bdc3c7;
+    line-height: 1.4;
+  }
+
+  /* Main Body Layout */
+  .main-content {
+    display: flex;
+  }
+
+  .left-col {
+    width: 35%;
+    background: #f8f9fa;
+    padding: 25px;
+    border-right: 1px solid #eee;
+  }
+
+  .right-col {
+    width: 65%;
+    padding: 25px 35px;
+  }
+
+  .section-title {
+    color: #2980b9;
+    border-bottom: 2px solid #3498db;
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    font-size: 0.85em;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-top: 25px;
+  }
+
+  .section-title:first-child { margin-top: 0; }
+
+  ul {
+    padding-left: 18px;
+    margin: 0 0 20px 0;
+  }
+
+  li { margin-bottom: 8px; font-size: 0.9em; }
+
+  .personal-info p {
+    font-size: 0.85em;
+    margin: 5px 0;
+    color: #555;
+  }
+
+  .personal-info strong { color: #2c3e50; }
+
+  .item { margin-bottom: 20px; }
+  .item-title { font-weight: bold; color: #333; display: block; }
+  .item-sub { font-style: italic; color: #7f8c8d; font-size: 0.9em; }
+
+  /* Declaration Styling */
+  .declaration-box {
+    margin-top: 40px;
+    font-size: 0.85em;
+    color: #555;
+    line-height: 1.6;
+  }
+
+  .signature {
+    margin-top: 30px;
+    border-top: 1px solid #333;
+    width: 200px;
+    text-align: center;
+    font-weight: bold;
+    color: #2c3e50;
+    padding-top: 5px;
+  }
+
+  .footer {
+    text-align: center;
+    padding: 15px;
+    font-size: 0.75em;
+    color: #95a5a6;
+    background: #fafafa;
+    border-top: 1px solid #eee;
+  }
+</style>
+</head>
+<body>
+
+<div class="resume-container">
+  <div class="header">
+    <div class="profile-pic">
+      <img src="https://avatars.githubusercontent.com/u/223619607?s=400&u=c023f6ee5262ba52b3a326e2bf67c44733f0f054&v=4" alt="Janna Roselle M. Formoso" style="width: 100%; height: 100%; object-fit: cover;">
+    </div>
+    <div class="header-text">
+      <h1>Janna Roselle M. Formoso</h1>
+      <p class="contact-info">
+        📍 649 Granate St. Villa Verde, Novaliches, Quezon City, Phil.<br>
+        📧 formosojannaroselle@email.com | 📱 09993620494
+      </p>
+      <p style="font-size: 0.95em; opacity: 0.9; margin-top: 10px;">Aspiring Web Developer & Systems Designer</p>
+    </div>
+  </div>
+
+  <div class="main-content">
+    <div class="left-col">
+      <h3 class="section-title">Personal Profile</h3>
+      <div class="personal-info">
+        <p><strong>Age:</strong> 22</p>
+        <p><strong>Sex:</strong> Female</p>
+        <p><strong>Birthday:</strong> April 17, 2003</p>
+        <p><strong>Birthplace:</strong> Candon City, Ilocos Sur</p>
+        <p><strong>Height:</strong> 5'1"</p>
+        <p><strong>Weight:</strong> 39 kg</p>
+      </div>
+
+      <h3 class="section-title">Technical Skills</h3>
+      <ul style="list-style-type: none; padding-left: 0;">
+        <li><strong>Web:</strong> HTML, CSS, JavaScript</li>
+        <li><strong>Logic:</strong> Python, System Design</li>
+        <li><strong>Hardware:</strong> Microcontrollers</li>
+        <li><strong>Tools:</strong> MS Office, VS Code</li>
+      </ul>
+
+      <h3 class="section-title">Strengths</h3>
+      <ul style="list-style-type: none; padding-left: 0;">
+        <li>✔ Data Accuracy</li>
+        <li>✔ Inventory Logic</li>
+        <li>✔ User Training</li>
+      </ul>
+    </div>
+
+    <div class="right-col">
+      <h3 class="section-title">Professional Experience</h3>
+
+      <div class="item">
+        <span class="item-title">Student Developer (OJT)</span>
+        <span class="item-sub">Annyeonghaseyo! Korean Store</span>
+        <ul>
+          <li>Developed a custom digital inventory system to automate product tracking.</li>
+          <li>Transitioned store records from manual paper logs to a digital database.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <span class="item-title">Data Encoder</span>
+        <span class="item-sub">Small Printing Shop</span>
+        <ul>
+          <li>Managed high-volume data entry and records digitization.</li>
+        </ul>
+      </div>
+
+      <h3 class="section-title">Educational Attainment</h3>
+
+      <div class="item">
+        <span class="item-title">College</span>
+        <span class="item-sub">St. John Technological College of the Philippines</span>
+        <p style="font-size: 0.85em; margin-top: 4px;">4th Year Student</p>
+      </div>
+
+      <div class="item">
+        <span class="item-title">Senior High School</span>
+        <span class="item-sub">Ilocos Sur Community College</span>
+      </div>
+
+      <div class="item">
+        <span class="item-title">Junior High School</span>
+        <span class="item-sub">San Sebastian National High School</span>
+      </div>
+
+      <div class="item">
+        <span class="item-title">Elementary Education</span>
+        <span class="item-sub">San Sebastian Elementary School</span>
+      </div>
+
+      <div class="declaration-box">
+        <p>I hereby certify that the above information is true and correct to the best of my knowledge and belief.</p>
+        
+        <div class="signature">
+          JANNA ROSELLE M. FORMOSO
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+  </div>
+</div>
+
+</body>
+</html>
